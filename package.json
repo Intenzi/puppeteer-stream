@@ -6,6 +6,7 @@
 	"types": "dist/PuppeteerStream.d.ts",
 	"scripts": {
 		"build": "tsc -p . && tsc -p extension",
+		"prepare": "npm run build",
 		"test": "node examples/file.js"
 	},
 	"keywords": [
